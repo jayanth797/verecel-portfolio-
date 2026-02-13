@@ -167,7 +167,7 @@ export default function Home() {
               <span className="bg-cyan-900 text-cyan-200 px-2 py-1 rounded">Mobile</span>
             </div>
             <a
-              href="https://myntra-t8bn.onrender.com/"
+              href="https://myntra-iu7k6ccd0-jayanth797s-projects.vercel.app/"
               target="_blank"
               className="mt-auto bg-cyan-500 px-6 py-2 rounded-lg hover:bg-cyan-400 text-black font-semibold transition text-center"
             >
